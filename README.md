@@ -23,24 +23,10 @@ I learn by building projects and experimenting with different technologies, from
 | [SIEM Project](https://github.com/quinndaamen/SIEM-Lab) | Building a small security monitoring environment to collect, analyse and investigate logs from different systems. | Wazuh / Elastic, Linux, Windows | Personal |
 ---
 
-### Currently learning
-- Network security
-- 
----
-
 ### Tech Stack (Beginner-Level)
-Linux | Python | Hardware | Azure | GNS3 
+AWS/GCP/Azure | Terraform | Kubernetes | 
 
 ---
-
-### Earlier Projects
-
-I have also worked on software development, hardware and application projects during my earlier semesters.
-
-These projects helped me build the programming and problem-solving foundation that I now use in infrastructure and security projects.
-
----
-
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/quinn-daamen-654128305/) • [GitHub](https://github.com/quinndaamen)
