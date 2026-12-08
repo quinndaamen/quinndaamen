@@ -1,8 +1,8 @@
 # Hello there, I'm Quinn Daamen
 
-ICT student at Fontys focused on **Cyber Security and Cloud Infrastructure**.
+ICT student at Fontys focused on **Cloud Infrastructure**.
 
-I learn by building projects and experimenting with different technologies, from software development to networking and infrastructure.
+I learn by building projects and experimenting with different technologies i have hands on experience and am currently exploring the field of networking and infrastructure.
 
 ---
 
@@ -29,8 +29,8 @@ AWS/GCP/Azure | Terraform | Kubernetes |
 ---
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/quinn-daamen-654128305/)
-E-Mail quinndaamen08@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/quinn-daamen-654128305/)
+- E-Mail quinndaamen08@gmail.com
 
 ---
 
