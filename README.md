@@ -30,7 +30,7 @@ AWS/GCP/Azure | Terraform | Kubernetes |
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/quinn-daamen-654128305/)
-[E-Mail](quinndaamen08@gmail.com)
+E-Mail quinndaamen08@gmail.com
 
 ---
 
